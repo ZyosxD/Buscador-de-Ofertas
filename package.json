@@ -1,0 +1,15 @@
+{
+  "name": "vehicle-search-bot",
+  "version": "1.0.0",
+  "description": "A bot to search for vehicle listings on Facebook Marketplace and KSL Classifieds.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cli-table3": "^0.6.3",
+    "puppeteer": "^21.0.0",
+    "yargs": "^17.7.2"
+  }
+}
